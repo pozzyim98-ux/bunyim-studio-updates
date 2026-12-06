@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "notes": "- Fix black screen video preview (streaming + auto H.264 repair)\n- Batch Dubber: Load All into Main Studio & Gemini Web support\n- Voice Clone: Auto-apply uploaded/cloned voice & stronger timbre\n- Added global Cancel button for all running tasks",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.0.2.zip"
+  "version": "1.0.3",
+  "notes": "- 1-Click Auto-Install AI Engine (Python + Whisper + Edge-TTS) on any new Windows PC\n- Smart Python runtime resolver + clear Khmer error prompts",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.0.3.zip"
 }
