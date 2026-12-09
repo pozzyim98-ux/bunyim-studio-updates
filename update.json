@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "notes": "- 1-Click Auto-Install AI Engine (Python + Whisper + Edge-TTS) on any new Windows PC\n- Smart Python runtime resolver + clear Khmer error prompts",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.0.3.zip"
+  "version": "1.0.4",
+  "notes": "- Unlimited Multi-Hour Video Dubbing (10-min chunked audio extraction + FFmpeg error fix)\n- Real Spectral Voice Cloning + Character Roles (តួឯក, តួរង, តួអាក្រក់, តួផ្សេងៗ) + Instant Khmer Clone Preview\n- Interactive Blur Box (Drag & 8 Anchor Points), Draggable Logo + Opacity, Moving Title/Watermark, Import/Export SRT, & Close Video button",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.0.4.zip"
 }
