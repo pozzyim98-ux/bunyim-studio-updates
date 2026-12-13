@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
-  "notes": "- Unlimited Multi-Hour Video Dubbing (10-min chunked audio extraction + FFmpeg error fix)\n- Real Spectral Voice Cloning + Character Roles (តួឯក, តួរង, តួអាក្រក់, តួផ្សេងៗ) + Instant Khmer Clone Preview\n- Interactive Blur Box (Drag & 8 Anchor Points), Draggable Logo + Opacity, Moving Title/Watermark, Import/Export SRT, & Close Video button",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.0.4.zip"
+  "version": "1.1.4",
+  "notes": "- Fixed Instant Video Playback via Local HTTP Range Server (replaces stalled custom protocol stream so 1-4h videos play & seek immediately)\n- Bulletproof Import SRT Button & Drag-and-Drop (supports UTF-8/UTF-16/GBK, .SRT/.VTT/.ASS, webUtils path + native file picker fallback)\n- Gemini ~300-Word Smart Batching + Anti-Repetition Engine",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.1.4.zip"
 }
