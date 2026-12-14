@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
-  "notes": "- Fixed Instant Video Playback via Local HTTP Range Server (replaces stalled custom protocol stream so 1-4h videos play & seek immediately)\n- Bulletproof Import SRT Button & Drag-and-Drop (supports UTF-8/UTF-16/GBK, .SRT/.VTT/.ASS, webUtils path + native file picker fallback)\n- Gemini ~300-Word Smart Batching + Anti-Repetition Engine",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.1.4.zip"
+  "version": "1.1.7",
+  "notes": "- Gemini 300-Line Default Batching (fixed 45-line limit so Gemini Web & Gemini AI send 300 subtitle lines/phrases per batch cleanly)\n- Reliable Long-Video Playback (8MB HTTP range chunk cap, Play buffering indicator without double-click cancellation, 3x faster 480p proxy for non-H264 long movies)\n- Boxblur -22 & Mono BGM Fixes + Chunked Voice Gen Progress Modal",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.1.7.zip"
 }
