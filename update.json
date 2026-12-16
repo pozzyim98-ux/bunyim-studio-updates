@@ -1,5 +1,5 @@
 {
-  "version": "1.1.7",
-  "notes": "- Gemini 300-Line Default Batching (fixed 45-line limit so Gemini Web & Gemini AI send 300 subtitle lines/phrases per batch cleanly)\n- Reliable Long-Video Playback (8MB HTTP range chunk cap, Play buffering indicator without double-click cancellation, 3x faster 480p proxy for non-H264 long movies)\n- Boxblur -22 & Mono BGM Fixes + Chunked Voice Gen Progress Modal",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.1.7.zip"
+  "version": "1.2.0",
+  "notes": "- High-Speed Streaming Khmer TTS (28-way asyncio Semaphore + 120-cue batching matching 32332 speed)\n- Zero-Leftover Auto-Recovery (5-attempt synthesis, silent symbol fallback, 3 frontend retry passes & Render pre-pass)\n- Instant Long/HEVC Playback (native Chromium decode first, lossless +faststart copy only when needed, 4MB HTTP Range chunks)\n- Durable Job Checkpointing & Resume (per-4min Whisper slice checkpoints + 1-click Job Resume banner)\n- Structured Logging, Temp Auto-Cleanup, Export Integrity Probe Verification & Settings Diagnostics",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.2.0.zip"
 }
