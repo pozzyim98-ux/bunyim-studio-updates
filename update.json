@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "notes": "- High-Speed Streaming Khmer TTS (28-way asyncio Semaphore + 120-cue batching matching 32332 speed)\n- Zero-Leftover Auto-Recovery (5-attempt synthesis, silent symbol fallback, 3 frontend retry passes & Render pre-pass)\n- Instant Long/HEVC Playback (native Chromium decode first, lossless +faststart copy only when needed, 4MB HTTP Range chunks)\n- Durable Job Checkpointing & Resume (per-4min Whisper slice checkpoints + 1-click Job Resume banner)\n- Structured Logging, Temp Auto-Cleanup, Export Integrity Probe Verification & Settings Diagnostics",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.2.0.zip"
+  "version": "1.2.2",
+  "notes": "- CapCut Studio Video Editor Tab (multi-track timeline, Split/Trim/Speed/Crop/Merge, Filter presets like Golden Sunset, Transitions, Text/Logo/Audio tracks, Undo/Redo, Real MP4 Export)\n- Thumbnail (9:16, 16:9, 1:1 + Save Thumbnail JPG/PNG Standalone) & Promotional Video (Start / End / Both with duration control)\n- China Server Route + Auto-Failover & Real-Time Latency Health Check\n- Clearer Natural Khmer Lip-Sync + Pre-Export Untranslated Sentence Guard",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.2.2.zip"
 }
