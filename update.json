@@ -1,5 +1,5 @@
 {
-  "version": "1.2.2",
-  "notes": "- CapCut Studio Video Editor Tab (multi-track timeline, Split/Trim/Speed/Crop/Merge, Filter presets like Golden Sunset, Transitions, Text/Logo/Audio tracks, Undo/Redo, Real MP4 Export)\n- Thumbnail (9:16, 16:9, 1:1 + Save Thumbnail JPG/PNG Standalone) & Promotional Video (Start / End / Both with duration control)\n- China Server Route + Auto-Failover & Real-Time Latency Health Check\n- Clearer Natural Khmer Lip-Sync + Pre-Export Untranslated Sentence Guard",
-  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.2.2.zip"
+  "version": "1.2.3",
+  "notes": "- High-Voltage Lightning UI + Vertical Hologram Scanner Overlay\n- VPN Cloud Voice Mode (Fast Zero-CPU Voice Generation + GPU Export)\n- CapCut Desktop Pro 3-Pane Studio Editor + Manual Drag/Resize Controls\n- Sponsor VIP Animated Templates (.WEBM Alpha) & Video Sponsor Overlay (.MP4/.WEBM/.MOV + Green Screen)\n- Fixed Left Tool Dock spacing & live video overlay controls",
+  "downloadUrl": "https://raw.githubusercontent.com/pozzyim98-ux/bunyim-studio-updates/main/BUNYIM-STUDIO-PRO-update-v1.2.3.zip"
 }
