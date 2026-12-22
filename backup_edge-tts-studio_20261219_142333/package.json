@@ -1,0 +1,103 @@
+{
+  "name": "bunyim-studio-pro",
+  "version": "1.2.2",
+  "productName": "BUNYIM STUDIO PRO",
+  "description": "BUNYIM STUDIO PRO - AI Khmer Video Dubbing & Voice Cloning Studio",
+  "author": "BUNYIM STUDIO PRO",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"tsc -p tsconfig.electron.json --watch\" \"wait-on tcp:5173 dist-electron/main.js && node scripts/launch-electron.cjs --dev\"",
+    "build:renderer": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build": "npm run build:renderer && npm run build:electron",
+    "dist:win": "npm run build && electron-builder --win",
+    "start": "npm run build && node scripts/launch-electron.cjs",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit"
+  },
+  "build": {
+    "appId": "com.bunyim.studio.pro",
+    "productName": "BUNYIM STUDIO PRO",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json",
+      "bunyim-config.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../bin/ffmpeg.exe",
+        "to": "bin/ffmpeg.exe"
+      },
+      {
+        "from": "../bin/ffprobe.exe",
+        "to": "bin/ffprobe.exe"
+      },
+      {
+        "from": "electron/python/dub_worker.py",
+        "to": "python/dub_worker.py"
+      },
+      {
+        "from": "public/bunyim-logo.ico",
+        "to": "bunyim-logo.ico"
+      },
+      {
+        "from": "bunyim-config.json",
+        "to": "bunyim-config.json"
+      }
+    ],
+    "win": {
+      "icon": "public/bunyim-logo.ico",
+      "artifactName": "BUNYIM-STUDIO-PRO-${version}-${arch}.${ext}",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BUNYIM STUDIO PRO",
+      "artifactName": "BUNYIM-STUDIO-PRO-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "BUNYIM-STUDIO-PRO-Portable-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "@electron/asar": "^3.4.1",
+    "framer-motion": "^12.0.0",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.18.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "wait-on": "^8.0.2"
+  }
+}
